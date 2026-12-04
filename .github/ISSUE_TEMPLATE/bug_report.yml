@@ -1,0 +1,75 @@
+name: Bug report
+description: Something in a JPOG mod doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please check the open issues first, in case someone has already reported this.
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Which mod?
+      options:
+        - T-Rex
+        - Stegosaurus
+        - Raptor
+        - Genesis moon
+        - Don't know
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Mod version
+      description: Shown in r2modman, or in your log as `Loading [JPOGTrex x.y.z]`.
+      placeholder: "1.1.8"
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Were you the host or a client?
+      options:
+        - Host
+        - Client
+        - Singleplayer
+        - Don't know
+    validations:
+      required: true
+  - type: input
+    id: moon
+    attributes:
+      label: Moon
+      placeholder: "Vow"
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+      placeholder: |
+        1. Landed on Vow and walked into the forest
+        2. ...
+        Expected: ...
+        What happened: ...
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log file
+      description: |
+        Drag `BepInEx/LogOutput.log` from your profile folder in here (r2modman: Settings > Browse profile folder).
+        Please send the log from the session where the bug happened, because the game overwrites it on every launch.
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods
+      description: Your mod list or the r2modman profile code. Leave it empty if you only run JPOG mods and their dependencies.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Screenshots, a video, how often it happens.

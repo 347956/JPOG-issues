@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ideas and questions
+    url: https://github.com/347956/JPOG-issues/discussions
+    about: Suggestions, questions and "does it work with mod X?" go in Discussions.
