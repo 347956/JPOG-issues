@@ -5,7 +5,7 @@ This is where you can report bugs, share ideas and ask questions about the JPOG 
 - [JPOG T-Rex](https://thunderstore.io/c/lethal-company/p/347956/JPOGTrex/)
 - [JPOG Stegosaurus](https://thunderstore.io/c/lethal-company/p/347956/JPOGStegosaurus/)
 - [JPOG Raptor](https://thunderstore.io/c/lethal-company/p/347956/JPOGRaptor/)
-- JPOG Genesis, a park moon (in development)
+- [JPOG Genesis](https://old.thunderstore.io/c/lethal-company/p/347956/JPOGGenesis/), a park moon
 
 This repository holds no code. It is only for feedback.
 
